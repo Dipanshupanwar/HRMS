@@ -1,0 +1,654 @@
+@charset "utf-8";
+/* CSS Document */
+
+#style-5::-webkit-scrollbar-track{
+  -webkit-box-shadow: inset 0 0 6px rgba(254,254,254,0.3);
+  background-color: #F2F5F8;
+  border-radius: 100px;
+}
+#style-5::-webkit-scrollbar
+{
+  width: 3px;
+  background-color: #08a8a8;
+  border-radius: 100px;
+}
+
+#style-5::-webkit-scrollbar-thumb
+{
+  background: #08a8a8;
+  border-radius: 100px;
+}
+::-webkit-scrollbar:vertical {
+    width:5px;
+}
+
+::-webkit-scrollbar:horizontal {
+    height: 5px;
+}
+
+/*----======= Header Part Css Close ========--------*/
+header {
+    width: 85%;
+    float: left;
+    background: #fff;
+    position: fixed;
+    z-index: 99;
+    height: 71px;
+    left: 15%;
+    transition: 0.5s ease-in-out;    
+    border-bottom: 1px solid #d9d9d9;
+}
+.arrows-icon-box{
+  margin-right: 48px;
+}
+.navbar {
+    position: relative;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -ms-flex-align: center;
+    align-items: center;
+    -ms-flex-pack: justify;
+    justify-content:normal;
+    padding: 15px 16px;
+}
+.navbar-dark .navbar-nav .nav-item {
+    height: auto;
+    padding: 0 0 0 25px;
+}
+.navbar-dark .navbar-nav .nav-link {
+    color: #253858;
+    display: block;
+    padding: 0;
+}
+
+.navbar-dark .navbar-nav .nav-link:focus, .navbar-dark .navbar-nav .nav-link:hover {
+    color: #253858;
+}
+.navbar-dark .navbar-nav .active>.nav-link, .navbar-dark .navbar-nav .nav-link.active, .navbar-dark .navbar-nav .nav-link.show, .navbar-dark .navbar-nav .show>.nav-link {
+    color: #253858;
+}
+.navbar-dark .navbar-nav .nav-link.disabled {
+    color: #fff;
+    background: #0052cc;
+    border-radius: 4px;
+}
+.head-right input.form-control {
+    padding: 0 12px 0 34px;
+    background: url(../images/search-icon.png) 10px 12px no-repeat;
+    color: #b4b4b4;
+    outline: none;
+}
+
+.navbar-dark .navbar-toggler {
+    color: #0052cc;
+    border-color: #0052cc;
+}
+.navbar-toggler {
+    background-color: #0052cc;
+}
+
+.head-part .navbar-nav {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: initial;
+    flex-direction: initial;
+}
+header .navbar-nav.ml-auto {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.dropdown-toggle::after {
+    display: inline-block;
+    margin-left: .255em;
+    vertical-align: .255em;
+    content: "";
+    border-top: .3em solid;
+    border-right: 0 solid transparent;
+    border-bottom: 0;
+    border-left: 0 solid transparent;
+}
+.dropdown-toggle1 {
+  background: #fff;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  text-align: center;
+  margin-top: -3px;
+}
+.dropdown-toggle1:focus{
+  background: #08a8a8;
+}
+.dropdown-toggle1:focus img {
+    filter: brightness(0) invert(2);
+    margin-top: 0;
+}
+.notificationCusBB {
+    background: #e26a47 !important;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    position: absolute;
+    right: -1px;
+    top: -6px;
+    border: none;
+    color: #fff;
+    font-size: 11px;
+}
+.profile-droup {
+    white-space: nowrap;
+    margin-top: 0;
+    margin-left: 15px;
+}
+.profile-droup .proImg {
+    width: 40px;
+    border-radius: 50%;
+    height: 40px;
+    object-fit: fill;
+}
+.profile-droup .right-doun{
+    padding-left: 18px;
+}
+.profile-droup span {
+    display: inline-block;
+    margin-left: 8px;
+    font-weight: 500;
+  font-size: 16px;
+  line-height: 18px;
+  color: #08a8a8;
+}
+.profile-droup span p{
+    margin: 0;
+    padding: 0;    
+    font-size: 12px;
+    font-weight: 400;
+}
+.dropdown-menu {
+    top: 56px !important;
+    right: 0;
+    left: auto;
+    z-index: 1000;
+    min-width: 230px;
+    padding: 19px 24px;
+    margin: 0;
+    font-size: 1rem;
+    color: #212529;
+    text-align: left;
+    list-style: none;
+    border: 0 solid rgba(0,0,0,.15);
+    background: #FFFFFF;
+    box-shadow: 0px 16px 48px -4px rgba(18, 31, 62, 0.1);
+    border-radius: 10px;
+}
+.dropdown-item {
+  display: block;
+  width: 100%;
+  padding:10px 0;
+  clear: both;
+  text-align: inherit;
+  white-space: nowrap;
+  background-color: transparent;
+  border: 0; 
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 16px;
+  color: #000;
+}
+.dropdown-item:focus, .dropdown-item:hover {
+    color: var(--bs-dropdown-link-hover-color);
+    background-color: transparent;
+}
+.dropdown-item .clr-pull-icon{
+  display: none;
+}
+.dropdown-item:hover{
+  background:transparent;
+  color: #08a8a8;
+}
+.dropdown-item:hover .clr-icon{
+  display: none;
+}
+.dropdown-item:hover .clr-pull-icon{
+  display: inline-block;
+}
+.dropdown-item-no {
+  display: flex;
+  font-weight: 500;
+  color:#e26a47;
+  margin-top: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+.dropdown-item-no:hover{
+  background: transparent;
+  color:  #e26a47;
+}
+.dropdown-menu hr {
+    margin-top: 16px;
+    margin-bottom: 0;
+    border: 0;
+    border-top: 1px solid transparent;
+    background-color: #898484;
+}
+.dropdown-noti{
+  overflow-y: scroll;
+  height: 250px;
+}
+.dropdown-notifications {
+  position: absolute;
+  top: 38px !important;
+  right: -92px !important;
+  z-index: 1000;
+  width: 312px;
+  left: auto !important;
+  border: none;
+  background: #FFFFFF;
+  box-shadow: 0px 0px 14px rgba(23, 54, 97, 0.04);
+  border-radius: 24px;
+  padding:19px 24px 25px;
+}
+.dropdown-notifications h2 {
+    font-weight: bold;
+    font-size: 20px;
+    line-height: 30px;
+    color: #000000;
+    padding: 24px 0 12px;
+}
+.dropdown-notifications h4 {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 24px;
+    color: #555770;
+    padding: 0 0 8px;
+    width: 100%;
+    float: left;
+    margin: 0;
+}
+.dropdown-notifications p{
+  font-weight: normal;
+  font-size: 12px;
+  line-height:20px;
+  color: #969696;
+  margin:11px 0 12px;
+}
+.dropdown-notifications p a{
+  color: #08a8a8;
+}
+.dropdown-notifications p:last-child{
+  margin-bottom: 0 !important;
+}
+.dropdown-notifications .dropdown-item {
+    padding: 5px 9px 5px 0;
+    float: left;
+    display: inline-flex;
+}
+.dropdown-notifications .all-noti-btn {
+  display: flex;
+  margin-top: 15px;
+}
+.dropdown-notifications .all-noti-btn button {
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  background: #08a8a8;  
+  width: 100%;
+  border-radius: 6px;
+  border: none;
+}
+.dropdown-notifications .all-noti-btn button:hover {
+    box-shadow: 0px 4px 31px rgba(8, 168, 168, 0.45);
+}
+.noti-box-80 {
+    width: 80%;
+    float: left;
+}
+.noti-box-80 h3 {
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 24px;
+    color: #1C1C28;
+    margin: 0;
+}
+.noti-box-80 p {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 24px;
+    color: #000000;
+    margin: 0;
+
+    padding: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block!important;
+}
+.noti-box-20 {
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.noti-box-20 p {
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 16px;
+    color: #555770;
+    margin: 0;
+}
+/*----======= Header Part Css Close ========--------*/
+
+/*----======= Site Menu Bar ========--------*/
+.side {
+    width: 15%;
+    float: left;
+    position: fixed;
+    top: 0;
+    height: 100%;
+    z-index: 9;
+}
+.mainswichBg {
+    position: absolute;
+    top: 15px;
+    border: none;
+    background: rgba(8,168,168,0.1);
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s ease-in-out;
+}
+ .mainswichBg img {
+    transition: 0.5s ease-in-out;
+}
+aside .logoSecCss {
+    margin: 0;
+}
+aside .logoSecCss button {
+    padding: 0 20px 0 0;
+    border: none;
+    background: transparent;
+    display: flex;
+    height: 45px;
+    align-items: center;
+    justify-content: center;
+}
+aside .logoSecCss button img {
+    width: auto;
+    height: 45px;
+    transition: 0.5s ease-in-out;
+}
+aside {
+    position: fixed;
+    background: #fff;
+    display: block;
+    width: 15%;
+    height: 100%;
+    padding: 15px 0 100px 20px;
+    z-index: 999;    
+    transition: 0.5s ease-in-out;
+    border-right: 1px solid #d9d9d9;
+}
+aside ul {
+    margin:30px 0 0;
+    padding: 0 20px 0 0;
+    overflow: hidden auto;
+    height: 100%;
+}
+aside .headMenuText {
+    font-size: 14px;
+    font-weight: 500;
+    color: #959595;
+    margin:15px 0 10px;
+    display: flex;
+}
+aside li {
+    list-style-type: none;
+    margin-bottom: 8px;
+}
+aside li:hover {
+  background: rgba(8,168,168,0.1);
+  border-radius: 8px;
+}
+aside .active {
+  background: rgba(8,168,168,0.1);
+  border-radius: 8px;
+}
+aside .active button{
+  color: #08a8a8;
+}
+aside li button {
+  display: flex;
+  padding: 14px 10px 14px 10px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #000;
+  align-items: center;
+  border: none;
+  background: transparent;
+  justify-content: flex-start;
+  gap: 10px;
+  width: 100%;
+}
+aside li button span {
+    transition: 0.5s ease-in-out;
+    white-space: nowrap;
+}
+aside li button:hover{
+  text-decoration: none;
+  color: #08a8a8;
+   
+}
+aside li button img {
+  filter: brightness(0) invert(0.1);
+}
+aside li a:hover img{
+  filter: none;
+}
+aside hr {
+    margin-top: 32px;
+    margin-bottom: 32px;
+    border: 0;
+    border: 1px solid #F2F5F8;
+}
+aside .active img{
+  filter: none;
+}
+.toggle-wrap {
+  padding: 10px;
+  position: relative;
+  cursor: pointer;
+  float: left;
+  
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  display: none;
+}
+.toggle-bar,
+.toggle-bar::before,
+.toggle-bar::after,
+.toggle-wrap.active .toggle-bar,
+.toggle-wrap.active .toggle-bar::before,
+.toggle-wrap.active .toggle-bar::after {
+  -webkit-transition: all .2s ease-in-out;
+  -moz-transition: all .2s ease-in-out;
+  -o-transition: all .2s ease-in-out;
+  transition: all .2s ease-in-out;
+}
+.toggle-bar {
+  width: 25px;
+  margin: 10px 15px 10px 0;
+  position: relative;
+  border-top: 3px solid #303030;
+  display: block;
+  float: left;
+}
+.toggle-bar::before, .toggle-bar::after {
+    content: "";
+    display: block;
+    background: #303030;
+    height: 3px;
+    width: 25px;
+    position: absolute;
+    top: -10px;
+    -ms-transform: rotate(0deg);
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+    -ms-transform-origin: 13%;
+    -webkit-transform-origin: 13%;
+    transform-origin: 13%;
+}
+.toggle-bar::after {
+  top: 4px;
+}
+.toggle-wrap.active .toggle-bar {
+  border-top: 6px solid transparent;
+}
+.toggle-wrap.active .toggle-bar::before {
+  -ms-transform: rotate(45deg);
+  -webkit-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+.toggle-wrap.active .toggle-bar::after {
+  -ms-transform: rotate(-45deg);
+  -webkit-transform: rotate(-45deg);
+  transform: rotate(-45deg);
+}
+.drowerHiide{
+  margin-left: 10px;
+}
+/*----======= Site Menu Bar ========--------*/
+
+.sortingMain .mainswichBg img {
+    transform: rotate(180deg);
+    transition: 0.5s ease-in-out;
+}
+.sortingMain aside li button span{
+  display: none;
+  transition: 0.5s ease-in-out;
+}
+.sortingMain aside{
+    width: 4.3%;
+    padding: 15px 0 100px 0;
+    transition: 0.5s ease-in-out;
+}
+.sortingMain .side{
+    width: 4.3%;
+    transition: 0.5s ease-in-out;
+}
+.sortingMain aside .logoSecCss button {
+    padding: 0 0 0 0;
+    margin: 0 0 0 15px;
+}
+.sortingMain aside ul{
+  padding:0 15px 0;
+}
+.sortingMain aside li {
+    width: min-content;
+}
+.sortingMain aside li button{
+  padding: 14px;
+}
+.sortingMain aside .active button{
+  padding: 14px;
+}
+.sortingMain .logoSecCss button img {
+    margin:0;
+    transition: 0.5s ease-in-out;
+}
+.sortingMain .drowerHiide{
+  display: none;  
+  transition: 0.5s ease-in-out;
+}
+.sortingMain header, .sortingMain .main-container{
+    width: 95.7%;
+    left: 4.3%;
+    transition: 0.5s ease-in-out;
+}
+.sortingMain aside .headMenuText {
+    font-size: 12px;
+}
+.sortingMain aside .headMenuText span{
+    display: none;
+}
+/*----======= Main Heading Css Start ========--------*/
+.main-container {
+  width: 85%;
+  position: relative;
+  left: 15%;
+  padding:36px 32px;
+  top: 71px;
+  transition: 0.5s ease-in-out;
+}
+
+@media (max-width: 1600px){
+aside { width: 18%;}
+.main-container, header {width: 82% ; left: 18% ;}
+aside ul {padding: 0 10px 0 0;}
+.sortingMain aside {width: 5.3%;}
+.sortingMain header, .sortingMain .main-container {width: 94.7%; left: 5.3%;}
+}
+
+@media (max-width: 1366px){
+aside { width: 19%;}
+.main-container, header {width: 81% ; left: 19% ;}
+aside ul {padding: 0 10px 0 0;}
+.sortingMain aside {width: 6.3%;}
+.sortingMain header, .sortingMain .main-container {width: 93.7%; left: 6.3%;}
+}
+@media (max-width: 1280px){
+aside { width: 20%;}
+.main-container, header {width: 80% ; left: 20% ;}
+aside ul {padding: 0 10px 0 0;}
+.sortingMain aside {width: 7.3%;}
+.sortingMain header, .sortingMain .main-container {width: 92.7%; left: 7.3%;}
+}
+
+@media (max-width: 1279px) {
+.main-container {padding: 24px 20px !important;}
+
+.mainBody.maindrowerRes aside {width: 7.3%; transition: 0.5s ease-in-out;}
+.mainBody.maindrowerRes header, .mainBody.maindrowerRes .main-container {width: 92.7%; left: 7.3%; transition: 0.5s ease-in-out;}
+.mainBody.maindrowerRes aside .headMenuText span, .mainBody.maindrowerRes .drowerHiide {display: none;}
+
+.sortingMain header, .sortingMain .main-container {width: 80% ; left: 20% ; transition: 0.5s ease-in-out;}
+.sortingMain .drowerHiide, .sortingMain aside li button span {display: block;}
+.sortingMain aside { width: 20%; transition: 0.5s ease-in-out;}
+.sortingMain aside li button, .sortingMain aside .active button{ padding: 14px 10px; font-size: 13px; line-height: 18px; gap: 6px;}
+
+.mainBody.maindrowerRes aside li button span {display: none;}
+.mainBody.maindrowerRes aside li {width:  max-content;;}
+}
+
+@media (max-width: 1024px){
+aside li button {font-size: 12px;}
+aside { padding: 15px 0 100px 10px;}
+.sortingMain aside ul {padding: 0 10px 0;}
+.sortingMain aside { width: 24%;}
+.sortingMain header, .sortingMain .main-container {width: 76% ; left: 24% ;}
+}
+
+@media (max-width: 991px){
+.sortingMain aside li {width: auto;}
+.sortingMain aside { width: 26%;}
+.sortingMain header, .sortingMain .main-container {width: 74% ; left: 26% ;}
+}
+
+@media (max-width: 860px){
+.sortingMain aside li {width: auto;}
+.sortingMain aside { width: 30%;}
+.sortingMain header, .sortingMain .main-container {width: 70% ; left: 30% ;}
+}
+@media (max-width: 767px){
+.mainBody{display: none;}
+}
+/*----======= Main Heading Css Start ========--------*/
